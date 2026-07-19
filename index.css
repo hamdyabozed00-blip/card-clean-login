@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to left,#cad7fd,#e1e2e6);
+}
+.container {
+    margin-top: 200px;
+    width: 70%;
+    background-color: white;
+}
+.face {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+    
+
+}
+.container .face .front {
+    background-color: white;
+}
+.container .face .back {
+    background-color: #533bad;
+    border-radius: 150px 0 0 150px;
+}
+.face .front,.back {
+    background-color: aqua;
+    width: 100%;
+    text-align: center;
+    height: 480px;
+}
+.face .front .top .signin {
+    padding-top: 50px;
+    font-size: 33px;
+    font-weight: bold;
+    color: black;
+    font-family: sans-serif;
+
+
+}
+.face .front .top .icon {
+    padding: 35px;
+    gap: 20px;
+}
+ .face .front .top .icon i{
+    border: 1px solid #f7f7f7;
+    padding: 15px;
+    text-align: center;
+    display: inline;
+    font-size: 15px;
+    transition: .3s;
+
+
+}
+.face .front .top .icon i:hover {
+    transform: scale(1.1);
+}
+.face .front .top p {
+   font-size: 15px;
+   font-weight: bold ;
+   font-family: Arial, Helvetica, sans-serif;
+
+}
+.face .front .input {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+
+}
+.face .front .input input {
+    width: 430px;
+    height: 40px;
+    border: none;
+    background-color: #eeeeee;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    padding-left: 10px;
+}
+.face .front .input input:hover {
+    border: 1px solid #533bad;
+}
+.face .front .bottom .forget {
+    font-weight: bold;
+    padding: 15px;
+}
+.face .front .bottom a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px;
+    color: white;
+    background-color: #533bad;
+    width: 150px;
+    height: 50px;
+    align-content: center;
+    border-radius: 15px;
+    font-weight: bold;
+    font-family: sans-serif;
+    transition: .3s;
+}
+.face .front .bottom a:hover {
+transform: scale(1.1);
+}
+.back .hello {
+ padding: 100px; 
+}
+.back .hello .freind{
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: sans-serif;
+    padding: 20px;
+
+}
+.back .hello .word1 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+
+}
+.back .signup  {
+    margin: -50px 100px 0 100px;
+}
+.back .signup .sign {
+    text-decoration: none;
+    display: inline-block;
+    border: 1px solid white;
+    width: 200px;
+    height: 50px;
+    color: white;
+    align-content: center;
+    border-radius: 10px;
+    font-weight: bold;
+    font-family: sans-serif;
+    transition: .3s;
+}
+.back .signup .sign:hover {
+    transform: scale(1.1);
+    color: #533bad;
+    background-color: white;
+}
+
+
+
+
+
+
+
